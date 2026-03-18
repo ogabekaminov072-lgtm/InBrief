@@ -1,0 +1,34 @@
+.calendar-items {
+  position: absolute;
+  top: 3em;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  overflow: hidden;
+}
+
+.calendar-item {
+  position: absolute;
+  padding: 0.5em;
+  background: var(--foreground-highlight-color);
+  left: 0;
+  right: 0;
+}
+
+.calendar-item-timespan {
+  font-size: 0.75em;
+  color: var(--deemphasized-text);
+  margin-top: 3px;
+}
+
+.calendar-now {
+  position: absolute;
+  height: 1px;
+  background: var(--widget-ui-control-color);
+  left: 0;
+  right: 0;
+}
+
+.calendar-item-timespan-start:after {
+  content: ' - ';
+}
